@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVAxLH Cinema · Trang chủ (Đáp án hoàn chỉnh Phần 1)</title>
+  <link rel="stylesheet" href="css/cinema.css">
+</head>
+<body>
+  <header class="cinema-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span>NOVAxLH <span class="brand-accent">Cinema</span></span>
+      </a>
+
+      <nav class="nav-actions" id="nav-auth-area" aria-label="Điều hướng chính">
+        <a href="#trending" class="btn btn-ghost">Trending Movies</a>
+        <a href="login.html" class="btn btn-ghost">Đăng nhập</a>
+        <a href="register.html" class="btn btn-red">Đăng ký</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-banner">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker" id="hero-genre">Phim nổi bật · Sci-Fi 2014</span>
+        <h1 class="hero-title" id="hero-title">Interstellar</h1>
+        <p class="hero-desc" id="hero-desc">
+          Nhóm phi hành gia do cựu phi công Cooper dẫn đầu vượt qua hố sâu vũ trụ để tìm hành tinh mới có thể duy trì sự sống, mang theo hy vọng cuối cùng của nhân loại.
+        </p>
+        <div class="hero-buttons">
+          <button type="button" id="hero-watch-btn" class="btn btn-red">Watch Now</button>
+          <button type="button" id="hero-info-btn" class="btn btn-ghost">View Info</button>
+        </div>
+      </div>
+
+      <img id="hero-poster" src="images/poster-interstellar.jpg" alt="Poster Interstellar" class="hero-poster">
+    </div>
+  </section>
+
+  <main id="trending" class="container section-block">
+    <div class="section-head">
+      <h2>Trending Movies</h2>
+      <span class="section-hint">Bấm vào từng poster để xem trước lên Banner</span>
+    </div>
+
+    <div class="movie-row" id="movie-row">
+      <article class="movie-card is-active"
+        data-title="Interstellar"
+        data-genre="Sci-Fi · Adventure · 2014"
+        data-poster="images/poster-interstellar.jpg"
+        data-desc="Nhóm phi hành gia do cựu phi công Cooper dẫn đầu vượt qua hố sâu vũ trụ để tìm hành tinh mới có thể duy trì sự sống, mang theo hy vọng cuối cùng của nhân loại.">
+        <img src="images/poster-interstellar.jpg" alt="Interstellar" class="movie-poster">
+        <h3 class="movie-title">Interstellar</h3>
+        <p class="movie-meta">Sci-Fi · 2014</p>
+      </article>
+
+      <article class="movie-card"
+        data-title="Whalefall"
+        data-genre="Survival · Thriller · 2026"
+        data-poster="images/poster-whalefall.jpg"
+        data-desc="Chuyến lặn biển ngoài khơi California biến thành cuộc sinh tồn nghẹt thở giữa đại dương sâu thẳm khi thợ lặn trẻ phải đối mặt sinh vật khổng lồ.">
+        <img src="images/poster-whalefall.jpg" alt="Whalefall" class="movie-poster">
+        <h3 class="movie-title">Whalefall</h3>
+        <p class="movie-meta">Survival · 2026</p>
+      </article>
+
+      <article class="movie-card"
+        data-title="Avengers: Doomsday"
+        data-genre="Action · Sci-Fi · 2026"
+        data-poster="images/poster-avengers.jpg"
+        data-desc="Những siêu anh hùng từ nhiều đa vũ trụ bước vào trận chiến sinh tử trước hiểm họa chưa từng có mang tên Doctor Doom.">
+        <img src="images/poster-avengers.jpg" alt="Avengers: Doomsday" class="movie-poster">
+        <h3 class="movie-title">Avengers: Doomsday</h3>
+        <p class="movie-meta">Action · 2026</p>
+      </article>
+
+      <article class="movie-card"
+        data-title="Spider-Man: Across the Spider-Verse"
+        data-genre="Animation · Action · 2023"
+        data-poster="images/poster-spiderman.jpg"
+        data-desc="Miles Morales du hành xuyên đa vũ trụ cùng Gwen Stacy và hội Người Nhện để bảo vệ thực tại và những người thân yêu.">
+        <img src="images/poster-spiderman.jpg" alt="Spider-Man: Across the Spider-Verse" class="movie-poster">
+        <h3 class="movie-title">Spider-Man: Across the Spider-Verse</h3>
+        <p class="movie-meta">Animation · 2023</p>
+      </article>
+
+      <article class="movie-card"
+        data-title="Inside Out 2"
+        data-genre="Animation · Family · 2024"
+        data-poster="images/poster-inside-out.jpg"
+        data-desc="Bước vào tuổi thiếu niên, trụ sở cảm xúc của Riley đón thêm những người bạn mới đầy bất ngờ như Lo Âu, Ngại Ngùng và Đố Kỵ.">
+        <img src="images/poster-inside-out.jpg" alt="Inside Out 2" class="movie-poster">
+        <h3 class="movie-title">Inside Out 2</h3>
+        <p class="movie-meta">Animation · 2024</p>
+      </article>
+
+      <article class="movie-card"
+        data-title="Demon Slayer: Infinity Castle"
+        data-genre="Anime · Action · 2025"
+        data-poster="images/poster-demon-slayer.jpg"
+        data-desc="Tanjiro, Nezuko và các Trụ Cột tiến sâu vào Vô Hạn Thành để đối đầu với những Thượng Huyền Quỷ mạnh nhất trong trận quyết chiến cuối cùng.">
+        <img src="images/poster-demon-slayer.jpg" alt="Demon Slayer: Infinity Castle" class="movie-poster">
+        <h3 class="movie-title">Demon Slayer: Infinity Castle</h3>
+        <p class="movie-meta">Anime · 2025</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="cinema-footer">
+    <div class="container footer-inner">
+      <span>Copyright &copy; NOVAxLH Cinema · Đáp án mẫu JSA Buổi 6</span>
+      <div class="footer-links">
+        <a href="index.html">Trang chủ</a>
+        <a href="login.html">Đăng nhập</a>
+        <a href="register.html">Đăng ký</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="movie-dialog" class="cinema-dialog">
+    <div class="dialog-head">
+      <h3 id="dialog-title">Thông tin phim</h3>
+      <button type="button" id="dialog-close" class="dialog-close" aria-label="Đóng">&times;</button>
+    </div>
+    <p id="dialog-genre" style="color:#98caff;font-size:0.86rem;margin-bottom:10px;font-weight:600;"></p>
+    <p id="dialog-desc" style="color:#b0b5c4;margin-bottom:16px;"></p>
+    <p style="font-size:0.86rem;color:#98caff;">Ghi chú lộ trình: Trang xem chi tiết phim &amp; dữ liệu API thật sẽ được lập trình ở Buổi 7.</p>
+  </dialog>
+
+  <script src="js/auth-demo.js"></script>
+</body>
+</html>
